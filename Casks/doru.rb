@@ -4,10 +4,10 @@ cask "doru" do
                                    linux: on_arch_conditional(arm: "arm64", intel: "x86_64")
   url_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.0.39"
-  sha256 arm:          "50fc7f4f393efff1a377c19b47b7c415700d281f78606a015fe85e70dabdb8a4",
-         arm64_linux:  "2317ee9b4cfe979d5329678022df383705a97d7d5a045c50d3191a2e8ba55fa7",
-         x86_64_linux: "8c254eb6894864e9d5b87ae1fc6d1c73c7536352585fe796d4a0d6f685f734f0"
+  version "0.0.40"
+  sha256 arm:          "4b178761e61892a5f18fefc51c449d72b340af584f3cfd2bb5465c4bd04440a5",
+         arm64_linux:  "4e4423da769734a608908bb6083f295868343d88d2402eb97a37efc1cfa9b268",
+         x86_64_linux: "2c2bab03811d8f99e267e5be4a6429382d036315e02036e532952be3b872fb9b"
 
   on_macos do
     depends_on arch: :arm64
