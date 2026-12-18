@@ -40,7 +40,7 @@ cask "doru" do
         # Must match the `name` stanza; the {{name}} template expands to the
         # names array and would render as ["Dóru"].
         Name=Dóru
-        Comment=Local-first genealogy for the AI era
+        Comment=Genealogy for the AI era
         Exec=/home/{{user}}/Applications/Doru.AppImage %U
         Icon=org.doru.doru
         Terminal=false
@@ -101,7 +101,7 @@ cask "doru" do
 
   url "https://github.com/borisovodov/doru/releases/download/v#{version}/doru-#{os}-#{url_arch}.#{url_ext}"
   name "Dóru"
-  desc "Local-first genealogy for the AI era"
+  desc "Genealogy for the AI era"
   homepage "https://doru.family/"
 
   livecheck do

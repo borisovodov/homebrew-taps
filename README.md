@@ -13,7 +13,7 @@ brew install --cask <cask>
 
 | Cask | Description | Homepage |
 |---|---|---|
-| [doru](Casks/doru.rb) | Local-first genealogy for the AI era | https://doru.family |
+| [doru](Casks/doru.rb) | Genealogy for the AI era | https://doru.family |
 
 Dóru's cask installs the signed and notarized macOS dmg (Apple Silicon,
 macOS 13 or later) and the AppImage on Linux (x86_64 and arm64). The app has
